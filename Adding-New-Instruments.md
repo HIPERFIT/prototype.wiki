@@ -50,7 +50,7 @@ Third add it to the list of available contracts
 allContracts = [VO.vanillaOption, RO.rainbowOption, BO.basket2Option, MNI.myNewInstrument]
 
 
-Now you are ready to go just go to the prototype fodlder press
+Now you are ready to go just go to the prototype folder press
 make run_web
 
 Your new code is available and the web server should run and you can see your results locally at 
